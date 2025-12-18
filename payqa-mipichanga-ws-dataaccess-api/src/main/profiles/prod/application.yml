@@ -1,0 +1,25 @@
+file:
+    server:
+        path: /share/content/mi-pichanga
+spring:
+    datasource:
+        password: M1P1CH4N64_d4t4b4s3.01062017
+        platform: mysql
+        url: jdbc:mysql://95.111.229.94:3306/MiPichanga
+        username: mi_pichanga
+    jpa:
+        database: MYSQL
+        hibernate:
+            naming:
+                implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+                physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.MySQLDialect
+                enable_lazy_load_no_trans: true
+                proc:
+                    param_null_passing: true
+        show-sql: true
+    servlet:
+        multipart:
+            enabled: true
